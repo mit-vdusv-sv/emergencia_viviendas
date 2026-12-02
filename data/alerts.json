@@ -3,7 +3,7 @@
   "source": {
     "name": "INAMHI · CAP y advertencias",
     "url": "https://servicios.inamhi.gob.ec/alertas/",
-    "retrievedAt": "2026-12-02T00:26:38.794Z"
+    "retrievedAt": "2026-12-02T21:49:18.647Z"
   },
   "complete": false,
   "feeds": [
@@ -15,9 +15,9 @@
     },
     {
       "name": "Advertencias",
-      "ok": true,
+      "ok": false,
       "complete": false,
-      "note": "no se encontraron la vigencia o el fenómeno; no se encontraron la vigencia o el fenómeno"
+      "note": "fetch failed"
     }
   ],
   "records": [

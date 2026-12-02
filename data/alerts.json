@@ -3,7 +3,7 @@
   "source": {
     "name": "INAMHI · CAP y advertencias",
     "url": "https://servicios.inamhi.gob.ec/alertas/",
-    "retrievedAt": "2026-12-01T23:53:18.241Z"
+    "retrievedAt": "2026-12-02T00:26:38.794Z"
   },
   "complete": false,
   "feeds": [
@@ -490,5 +490,5 @@
       "provinces": []
     }
   ],
-  "activeAtRetrieval": 0
+  "activeAtRetrieval": 6
 }

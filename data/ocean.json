@@ -3,14 +3,9 @@
   "source": {
     "name": "NOAA CPC · OISST mensual",
     "url": "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices",
-    "retrievedAt": "2026-11-15T07:09:47.362Z"
+    "retrievedAt": "2026-12-03T05:02:27.408Z"
   },
   "records": [
-    {
-      "month": "2024-11",
-      "nino12": 0.26,
-      "nino34": -0.14
-    },
     {
       "month": "2024-12",
       "nino12": -0.1,
@@ -125,6 +120,11 @@
       "month": "2026-10",
       "nino12": 5.25,
       "nino34": 3.25
+    },
+    {
+      "month": "2026-11",
+      "nino12": 5.68,
+      "nino34": 3.2
     }
   ]
 }

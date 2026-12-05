@@ -3,7 +3,7 @@
   "source": {
     "name": "INAMHI · CAP y advertencias",
     "url": "https://servicios.inamhi.gob.ec/alertas/",
-    "retrievedAt": "2026-12-05T10:00:01.682Z"
+    "retrievedAt": "2026-12-05T14:22:45.193Z"
   },
   "complete": false,
   "feeds": [
@@ -21,6 +21,24 @@
     }
   ],
   "records": [
+    {
+      "url": "https://cap-sources.s3.amazonaws.com/ec-inamhi-es/2026-12-05-11-23-48.xml",
+      "kind": "cap",
+      "id": "urn:oid:2.49.0.1.218.0.2026.12.5.11.23.48",
+      "status": "Actual",
+      "msgType": "Alert",
+      "references": "",
+      "severity": "Severe",
+      "event": "lluvia tormenta eléctrica",
+      "headline": "LLUVIAS Y TORMENTAS ELÉCTRICAS",
+      "description": "• Región Litoral: Lluvias entre fuertes e intensas con tormenta y ráfagas en norte de Esmeraldas, Santo Domingo, Los Ríos, Guayas, Manabí, Santa Elena, El Oro y zonas de perfil costero.\n• Región Interandina: Mayor intensidad en zonas occidentales de: Pichincha, Cotopaxi, Bolívar, Cañar, Azuay y Loja.\n• Región Amazónica: Eventos entre ligeros y moderados en estribación de cordillera de: Sucumbíos, Napo, Pastaza, Morona Santiago y Zamora Chinchipe.\n• Región Insular: Eventos en su mayoría ligeros y puntualmente moderados.",
+      "instruction": "¿QUÉ PUEDE PASAR? \n•Es probable que se produzca acumulación de agua en hogares, negocios y caminos susceptibles.\n•Las condiciones de las vías podrían verse afectadas por agua estancada, caída de árboles y niebla.\n•Descargas eléctricas y ráfagas de viento fuerte al generarse tormentas. \n• Riesgo de crecidas y desbordamiento de cuerpos de agua en Esmeraldas, Santo Domingo T., Guayas, Los Ríos, El Oro y cordillera occidental de Pichincha, Cotopaxi, Bolívar, Cañar, Azuay y Loja.\nZONAS AFECTADAS\n• Región Litoral: Lluvias entre fuertes e intensas en localidades de Esmeraldas, Santo Domingo, Los Ríos, Guayas, Manabí y El Oro.\n• Región Interandina: Mayor intensidad en zonas occidentales de: Pichincha, Cotopaxi, Bolívar y Loja.\n• Región Amazónica: Eventos moderados a lo largo de la región.\n• Región Insular: Eventos entre moderados  y puntualmente fuertes en las islas.",
+      "onset": "2026-12-04T22:00:00-05:00",
+      "expires": "2026-12-07T07:00:00-05:00",
+      "issued": "2026-12-05T06:23:48-05:00",
+      "area": "Galapagos",
+      "provinces": []
+    },
     {
       "url": "https://cap-sources.s3.amazonaws.com/ec-inamhi-es/2026-12-04-20-58-53.xml",
       "kind": "cap",
@@ -454,5 +472,5 @@
       "provinces": []
     }
   ],
-  "activeAtRetrieval": 4
+  "activeAtRetrieval": 5
 }

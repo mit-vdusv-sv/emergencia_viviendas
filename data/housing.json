@@ -3,23 +3,23 @@
   "source": {
     "name": "Google Sheets",
     "url": "https://docs.google.com/spreadsheets/d/1WoxZ11c5MAoZ6nhcRymTvVK6GkV6kBOG/edit?gid=1128467625",
-    "retrievedAt": "2026-11-27T15:05:52.920Z",
+    "retrievedAt": "2026-12-08T16:44:15.467Z",
     "reportDate": null
   },
   "reportedTotals": {
     "affected": null,
-    "minorIdentified": 176,
+    "minorIdentified": 9,
     "minorQualified": null,
     "majorIdentified": null,
     "majorQualified": null,
-    "rentIdentified": 79,
-    "rentQualified": 26,
+    "rentIdentified": 90,
+    "rentQualified": 82,
     "tupeIdentified": 33,
     "tupeQualified": null,
     "tpIdentified": 8,
     "tpQualified": null,
     "redUniqueReported": 213,
-    "combinedReported": 389
+    "combinedReported": 222
   },
   "records": [
     {
@@ -48,15 +48,15 @@
       "minorQualified": null,
       "majorIdentified": null,
       "majorQualified": null,
-      "rentIdentified": null,
-      "rentQualified": null,
+      "rentIdentified": 11,
+      "rentQualified": 11,
       "tupeIdentified": null,
       "tupeQualified": null,
       "tpIdentified": 1,
       "tpQualified": null,
       "redUniqueReported": 1,
       "combinedReported": 5,
-      "observations": "Asignación de vehículo para recopilación de expediente el 19 de noviembre"
+      "observations": ""
     },
     {
       "province": "Cañar",
@@ -175,7 +175,7 @@
       "majorIdentified": null,
       "majorQualified": null,
       "rentIdentified": 70,
-      "rentQualified": 24,
+      "rentQualified": 69,
       "tupeIdentified": 16,
       "tupeQualified": null,
       "tpIdentified": null,
@@ -188,7 +188,7 @@
       "province": "Guayas",
       "region": "Costa",
       "affected": null,
-      "minorIdentified": 167,
+      "minorIdentified": null,
       "minorQualified": null,
       "majorIdentified": null,
       "majorQualified": null,

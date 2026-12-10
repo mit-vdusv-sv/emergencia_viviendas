@@ -3,7 +3,7 @@
   "source": {
     "name": "Google Sheets",
     "url": "https://docs.google.com/spreadsheets/d/1WoxZ11c5MAoZ6nhcRymTvVK6GkV6kBOG/edit?gid=1128467625",
-    "retrievedAt": "2026-12-09T18:58:29.668Z",
+    "retrievedAt": "2026-12-10T20:53:40.598Z",
     "reportDate": null
   },
   "reportedTotals": {
@@ -13,7 +13,7 @@
     "majorIdentified": 0,
     "majorQualified": 0,
     "rentIdentified": 90,
-    "rentQualified": 82,
+    "rentQualified": 84,
     "tupeIdentified": 33,
     "tupeQualified": null,
     "tpIdentified": 8,
@@ -62,19 +62,19 @@
       "province": "Cañar",
       "region": "Sierra",
       "affected": null,
-      "minorIdentified": null,
+      "minorIdentified": 0,
       "minorQualified": null,
-      "majorIdentified": null,
+      "majorIdentified": 0,
       "majorQualified": null,
-      "rentIdentified": null,
+      "rentIdentified": 0,
       "rentQualified": null,
-      "tupeIdentified": null,
+      "tupeIdentified": 0,
       "tupeQualified": null,
-      "tpIdentified": null,
+      "tpIdentified": 0,
       "tpQualified": null,
       "redUniqueReported": 0,
       "combinedReported": 0,
-      "observations": ""
+      "observations": "No se han reportado emergencias por el fenómeno de El Niño que hayan provocado afectaciones en viviendas."
     },
     {
       "province": "Carchi",
@@ -193,7 +193,7 @@
       "majorIdentified": null,
       "majorQualified": null,
       "rentIdentified": 7,
-      "rentQualified": null,
+      "rentQualified": 2,
       "tupeIdentified": null,
       "tupeQualified": null,
       "tpIdentified": null,

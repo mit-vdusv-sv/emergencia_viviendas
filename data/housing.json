@@ -3,23 +3,23 @@
   "source": {
     "name": "Google Sheets",
     "url": "https://docs.google.com/spreadsheets/d/1WoxZ11c5MAoZ6nhcRymTvVK6GkV6kBOG/edit?gid=1128467625",
-    "retrievedAt": "2026-12-10T20:53:40.598Z",
+    "retrievedAt": "2026-12-14T22:40:27.593Z",
     "reportDate": null
   },
   "reportedTotals": {
     "affected": null,
     "minorIdentified": 9,
-    "minorQualified": null,
+    "minorQualified": 0,
     "majorIdentified": 0,
     "majorQualified": 0,
-    "rentIdentified": 90,
-    "rentQualified": 84,
+    "rentIdentified": 117,
+    "rentQualified": 111,
     "tupeIdentified": 33,
     "tupeQualified": null,
-    "tpIdentified": 8,
+    "tpIdentified": 10,
     "tpQualified": null,
-    "redUniqueReported": 213,
-    "combinedReported": 222
+    "redUniqueReported": 215,
+    "combinedReported": 224
   },
   "records": [
     {
@@ -48,8 +48,8 @@
       "minorQualified": null,
       "majorIdentified": null,
       "majorQualified": null,
-      "rentIdentified": 11,
-      "rentQualified": 11,
+      "rentIdentified": 26,
+      "rentQualified": 26,
       "tupeIdentified": null,
       "tupeQualified": null,
       "tpIdentified": 1,
@@ -142,11 +142,11 @@
       "rentQualified": null,
       "tupeIdentified": null,
       "tupeQualified": null,
-      "tpIdentified": 2,
+      "tpIdentified": 4,
       "tpQualified": null,
-      "redUniqueReported": 2,
-      "combinedReported": 2,
-      "observations": "Pendiente la entrega del GAD de documentación sobre los predios"
+      "redUniqueReported": 4,
+      "combinedReported": 4,
+      "observations": "Pendiente la Elaboracion de la Resolucion de Calificacion"
     },
     {
       "province": "Esmeraldas",
@@ -156,15 +156,15 @@
       "minorQualified": null,
       "majorIdentified": null,
       "majorQualified": null,
-      "rentIdentified": 2,
-      "rentQualified": 2,
+      "rentIdentified": 14,
+      "rentQualified": 14,
       "tupeIdentified": 17,
       "tupeQualified": null,
       "tpIdentified": null,
       "tpQualified": null,
       "redUniqueReported": 17,
       "combinedReported": 19,
-      "observations": "Conformando expendientes para arrendamiento, en espera del EVIN y la documentación del GAD Muisne"
+      "observations": ""
     },
     {
       "province": "Galápagos",
@@ -423,9 +423,9 @@
       "region": "Sierra",
       "affected": null,
       "minorIdentified": null,
-      "minorQualified": null,
+      "minorQualified": 0,
       "majorIdentified": null,
-      "majorQualified": null,
+      "majorQualified": 0,
       "rentIdentified": null,
       "rentQualified": null,
       "tupeIdentified": null,
